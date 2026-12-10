@@ -1,0 +1,22 @@
+body{
+color:DarkOliveGreen;
+text-decoration: underline;
+text-align:center;
+font-size:40px;
+}
+h2{
+  color:red;
+}
+strong{
+  background-color:lightgrey;
+  color:red;
+}
+
+.alert-box{
+  background-color:yellow;
+  color:red;
+  font-weight:bold;
+  font-size:40px;
+  border:5px dashed orange;
+  text-align:center;
+}
