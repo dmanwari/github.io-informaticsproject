@@ -1,23 +1,77 @@
 <!DOCTYPE html>
 <html>
   <head>
-  <title>Diego's about me Page</title>
+    <title>My Work</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
   </head>
-  <body> <!--- Everything goes in here!-->
-  <h1>welcome to my page</h1>
-  <h2>who I am </h2>
-  <p> I am Diego I am from Warsaw IN, I am studying law and public policy at IU and I love spongebob</p>
- <ul>
-   <li>Being outside</li>
-   <li>lifting</li>
-   <li>swimming</li>
-   </ul>
-   <details>
-     <p>Lets look at a movie to watch: <a href= "https://youtu.be/v9QtM6qnG50?si=Z3s_Abua-FZ9mSA9">Mr Beast video</a>. </p>
-     <summary>A fun fact about me</summary>
-     <p>I was team captain of my high school swim team</p>
-   </details>
-   <h3>Peak Strudel</h3> <iframe src="https://strudel.cc/#c291bmQoImFjZV9zZCBhY2Vfc2QgYWNlX3NkIGdtX3ZvaWNlX29vaHM2IGdtX3ZvaWNlX29vaHM2IGdtX3ZvaWNlX29vaHM2IGdtX3ZvaWNlX29vaHM2IGdtX3ZvaWNlX29vaHM2IGdtX3ZvaWNlX29vaHM2IGdtX3ZvaWNlX29vaHM2IGdtX3ZvaWNlX29vaHM2Iik%3D" width="100%" height="400"></iframe>
-    <img src= "https://share.google/rNO9wybDGsf2eeuJb" alt= "AI spongebob" width="400">
-   </body>
+  <body>
+    <header class="site-header">
+      <h1>My Work</h1>
+      <p>Projects I made in informatics this semester: generative art, a Strudel song, and data visualizations in R.</p>
+      <a href="index.html">Back to About Me</a>
+    </header>
+
+    <div class="my-work">
+
+      <!-- 1. GENERATIVE ART -->
+      <div class="work-card">
+        <h2>Generative Art: Tame Impala Album Cover</h2>
+        <!-- Paste your art's embed/share link into src. -->
+        <iframe src="https://editor.p5js.org/dmanwari/full/GAab4h2ji" title="My generative art piece"></iframe>
+        <p>
+          CAPTION: This is a spiral art is inspired from Tame Impala's psychadelic retro album cover "Currents". I wanted to incorporate a large scheme of color spinning around in a halucinating way.
+          I learned how precision is key and that typos change everything, especially when dealing with colors because a color can change with one incorrect letter or number.
+        </p>
+        <a href="https://editor.p5js.org/dmanwari/full/GAab4h2ji" target="_blank">Open the art in a new tab</a>
+      </div>
+
+      <!-- 2. STRUDEL SONG -->
+      <!-- 2. STRUDEL SONG -->
+<div class="work-card">
+  <h2>Strudel Song: Gamer Toons</h2>
+  <iframe src="https://strudel.cc/#Ly8gRHJ1bXM6IGtpY2sgKGJkKSwgc25hcmUgKHNkKSwgaGktaGF0IChoaCkKLy8gY29tbWFzIHBsYXkgdGhlIHRocmVlIHJvd3MgYXQgdGhlIHNhbWUgdGltZQpkcnVtczogc291bmQoImJkIH4gW2JkIGJkXSB%2BLCB%2BIHNkIH4gc2QsIGhoKjgiKQoKLy8gQmFzczogb25lIGxvdyBub3RlIHBlciBjeWNsZSwgY2hhbmdpbmcgZXZlcnkgY3ljbGUgd2l0aCA8ID4KLy8gdHJhbnNwb3NlKC0xMikgZHJvcHMgaXQgb25lIG9jdGF2ZSBsb3dlcgpiYXNzOiBuKCI8MCAzIDQgMj4iKQogIC5zY2FsZSgiQzM6bWlub3IiKQogIC50cmFuc3Bvc2UoLTEyKQogIC5zb3VuZCgic2F3dG9vdGgiKQoKLy8gTWVsb2R5OiBhIGRpZmZlcmVudCBwaHJhc2UgZWFjaCBjeWNsZQovLyBbIF0gPSBmYXN0ZXIgbm90ZXMsIH4gPSByZXN0LCBfID0gaG9sZCB0aGUgbm90ZQptZWxvZHk6IG4oIjxbMCAyIDQgfl0gWzMgXyAyIH5dIFs0IFs1IDRdIDIgMF0gWzIgXyBfIH5dPiIpCiAgLnNjYWxlKCJDNDptaW5vciIpCiAgLnNvdW5kKCJ0cmlhbmdsZSIpCg%3D%3D" title="My Strudel song"></iframe>
+  <p>
+    CAPTION: This song sounds exactly like an arcade machine gametrack that would be in a pixelated action game. I built it in with 3 layers doing a different function. Section 1 had the drums, Section 2 had the bass, secton 3 had the melody.
+    I tried the sawtooth sound with c minor 3 pitch helped give the song a video game vibe, which is interesting to me.
+  </p>
+  <a href="https://strudel.cc/#Ly8gRHJ1bXM6IGtpY2sgKGJkKSwgc25hcmUgKHNkKSwgaGktaGF0IChoaCkKLy8gY29tbWFzIHBsYXkgdGhlIHRocmVlIHJvd3MgYXQgdGhlIHNhbWUgdGltZQpkcnVtczogc291bmQoImJkIH4gW2JkIGJkXSB%2BLCB%2BIHNkIH4gc2QsIGhoKjgiKQoKLy8gQmFzczogb25lIGxvdyBub3RlIHBlciBjeWNsZSwgY2hhbmdpbmcgZXZlcnkgY3ljbGUgd2l0aCA8ID4KLy8gdHJhbnNwb3NlKC0xMikgZHJvcHMgaXQgb25lIG9jdGF2ZSBsb3dlcgpiYXNzOiBuKCI8MCAzIDQgMj4iKQogIC5zY2FsZSgiQzM6bWlub3IiKQogIC50cmFuc3Bvc2UoLTEyKQogIC5zb3VuZCgic2F3dG9vdGgiKQoKLy8gTWVsb2R5OiBhIGRpZmZlcmVudCBwaHJhc2UgZWFjaCBjeWNsZQovLyBbIF0gPSBmYXN0ZXIgbm90ZXMsIH4gPSByZXN0LCBfID0gaG9sZCB0aGUgbm90ZQptZWxvZHk6IG4oIjxbMCAyIDQgfl0gWzMgXyAyIH5dIFs0IFs1IDRdIDIgMF0gWzIgXyBfIH5dPiIpCiAgLnNjYWxlKCJDNDptaW5vciIpCiAgLnNvdW5kKCJ0cmlhbmdsZSIpCg%3D%3D" target="_blank">Open the song in Strudel</a>
+</div>
+
+      <!-- 3. R DATA VISUALIZATIONS -->
+      <div class="work-card">
+        <h2>R Data Visualizations</h2>
+        <p>
+          CAPTION: I used the episode ranking data set for my favorite cartoon TV series, Spongebob squarepants. The data set I used included the episodes and what they were all individually ranked out of 10, the rankings of the episodes over time in the series, and what a graph measuring which characters spoke the most words.
+          I learned that the earliest episodes of Spongebob were the most popular ones of the whole series.
+        </p>
+
+        <div class="r-images">
+          <figure>
+            <img src="01_episode_ratings.png" alt="01_episode_ratings.png">
+            <figcaption> This histogram chart describes what the rating of Spongebob episodes were out of 10, with the x-axis being rating out of 10 and the y-axis being how many epsidoes were ranked that specific number out of 10. Spongebob has many high rankings and proves to be a very popular show with the most popular ranking being 9/10.</figcaption>
+          </figure>
+          <figure>
+           <img src="02_ratings_over_time.png" alt="02_ratings_over_time.png">
+            <figcaption> This is a line graph chart, the x-axis has the chronological order of spongebob episdoes and the y-axis has the episode rating from 0-10. The line indicates that in the beginning, Spongebob episodes ranked very high, but over time it has went down, until a recent upwards trend with brand new episodes.</figcaption>
+          </figure>
+          <figure>
+            <img src="03_summary_words.png" alt="03_summary_words.png">  alt="DESCRIBE THE CHART: type of chart, what's on each axis, and the main pattern.">
+            <figcaption>This is a bar graph showing which chacter has spoken most often thoughout the Spongbob Squarepants series. The x-axis is the characters names, the y-axis is words spoken by the character. Squidward has the highest work count and Plankton says the least amount of words.  </figcaption>
+          </figure>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- REFLECTION -->
+    <section class="reflection">
+      <h2>Reflection</h2>
+      <p>
+        One paragraph: These projects are all great resources that I can use for future music, art, or ranking projects in my free time. I have learned to appreciate how advanced the world has become because learning to do these skills with out the direct guidance of an in-person teacher would be so hard and time consuming. My favorite skill that I have learned this semester is how to create music because I really enjoy beats from people like Kanye, Drake, and Tame Impala, and technology like this is great for experimenting beats that I can try to replicate or make sound similar to theirs. I would like to learn how to create that game simulation more in depth, because when we had the rolling ball and moveable man character it gave me the idea that with more education on character design, background design, and movement mechanics can eventually give me the opportunity to create a Roblox game of my own. I am also grateful to learn about github because now I can have the opportunity to create my own website if I ever have a good idea.
+      </p>
+    </section>
+  </body>
 </html>
+
+
